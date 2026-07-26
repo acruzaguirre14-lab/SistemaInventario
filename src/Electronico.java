@@ -35,7 +35,7 @@ public class Electronico extends Producto {
 
         super.mostrarInformacion();
 
-        System.out.println("Garantía: " + garantia + " meses");
+        System.out.println("Garantia: " + garantia + " meses");
         System.out.println("Precio Final: $" + calcularPrecio());
 
     }
